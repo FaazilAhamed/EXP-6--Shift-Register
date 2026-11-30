@@ -20,8 +20,10 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/82c30484-9354-4ac6-a6f3-de27b002cd13" />
 
-Testbench Program
+## Testbench Program
+<img width="1920" height="1080" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/3f8cbf4d-b127-4466-b3ff-43125aad608a" />
 
 
 
@@ -78,10 +80,12 @@ The waveform should agree with the operation table.
 The 4-bit SIPO Shift Register was realized using Verilog HDL, with the characteristic behaviour:
 
 Q(next) = {Q[2:0], sin}
+<img width="1051" height="588" alt="Screenshot (53)(1)" src="https://github.com/user-attachments/assets/981f76f3-1ae9-458f-a17b-c99534781a0b" />
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1920" height="1080" alt="Screenshot (55)" src="https://github.com/user-attachments/assets/5655c04e-0fa9-4e7a-8f34-7eaa153a2c8c" />
 
 
 
