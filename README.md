@@ -32,7 +32,7 @@ module shift_reg (
             Q <= 4'b0000;
         else
             Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
-    end
+end
  
     assign sout = Q[3];
 endmodule
